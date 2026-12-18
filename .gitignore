@@ -1,0 +1,10 @@
+# Copie de test de l'installation (tests\tester-tout.ps1)
+.test/
+# Sorties des tests et des générations
+sorties/
+# Modèles : jamais dans le dépôt
+*.safetensors
+*.part
+*.glb
+!exemples/**/*.glb
+__pycache__/
