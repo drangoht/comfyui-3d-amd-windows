@@ -130,3 +130,19 @@ C'est elle qui fait l'essentiel de la qualité :
 Prompt type pour la générer : « *<objet>, single object, full view, three-quarter view, centered, plain light grey
 background, studio lighting, product shot, highly detailed* » ; négatif : « *cropped, multiple objects, text, shadow,
 busy background* ».
+
+### Quand l'image est mauvaise, la régénérer plutôt que la réparer
+
+Une image trouvée en ligne ne remplit souvent pas ces conditions : filigranes (banques d'images), vue unique et
+inclinée, détails peints dans l'image (reflets, intérieur vu à travers une vitre). Le modèle 3D en hérite, et la texture
+aussi : UltraTex recopie les filigranes de l'image de référence, les faces cachées sont inventées et « bavent ».
+
+On peut tenter de corriger après coup (retirer un filigrane répété en grille par inversion du mélange alpha, retoucher
+la texture par zones, redessiner une vitre, découper en pièces…), mais chaque correction en révèle une autre. Retour
+d'expérience sur un vaisseau spatial tiré d'une banque d'images : une dizaine d'itérations de retouche pour un résultat
+toujours imparfait.
+
+**Il est souvent plus rapide et plus propre de régénérer l'image en local** (SDXL ou autre modèle d'images, une
+minute) avec le prompt ci-dessus, en s'inspirant de l'image d'origine pour la description, puis de relancer la
+génération 3D. Règle pratique : si l'image source a un filigrane, un fond chargé, un cadrage coupé ou une vue de profil,
+la régénérer **avant** de passer à la 3D.
