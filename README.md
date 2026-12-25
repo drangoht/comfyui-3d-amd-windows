@@ -45,6 +45,7 @@ Cliquer sur un aperçu pour ouvrir la vidéo (avec le son).
 |---|---|
 | [![Aperçu de La Dernière Orbite](exemples/videos/la-derniere-orbite.gif)](exemples/videos/README.md#la-dernière-orbite--bataille-spatiale) | [![Aperçu de La Planète Juteuse](exemples/videos/la-planete-juteuse.gif)](exemples/videos/README.md#la-planète-juteuse--planète-des-fruits) |
 | Vaisseaux et personnages générés avec **Pixal3D**, puis mis en scène dans Blender. Musique et effets, sans voix. | Dessin animé modélisé **directement dans Blender**, sans modèle généré par ComfyUI. Voix de synthèse en français. |
+| Créé en **≈ 3 h 30**, du prompt au film monté | Créé en **≈ 1 h 30**, du prompt au film monté |
 | [Voir](exemples/videos/README.md#la-dernière-orbite--bataille-spatiale) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Derniere_Orbite.mp4) (65 Mo) | [Voir](exemples/videos/README.md#la-planète-juteuse--planète-des-fruits) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Planete_Juteuse.mp4) (57 Mo) |
 
 **Lecture directe — La Dernière Orbite :**
@@ -55,7 +56,7 @@ https://github.com/user-attachments/assets/fbfbc719-0880-4af2-9fb3-23d97ca8e50a
 
 https://github.com/user-attachments/assets/25a2a4e7-eae5-460a-a0fa-733b34be2426
 
-Comment elles ont été faites, et crédits : [exemples/videos/](exemples/videos/).
+Prompts d'origine, étapes, durées et crédits : [exemples/videos/](exemples/videos/).
 
 ## Installation rapide
 
