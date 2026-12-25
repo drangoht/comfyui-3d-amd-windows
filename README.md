@@ -35,6 +35,20 @@ Vidéos MP4 et modèle GLB : [exemples/hache-viking/](exemples/hache-viking/).
 >
 > Avec une autre carte, il faudra sûrement adapter : voir [docs/05-depannage.md](docs/05-depannage.md#autre-configuration).
 
+## Premiers tests de vidéos
+
+Deux petits films d'animation faits sur la même machine avec Blender et Claude Code. **Ce sont mes tout premiers tests de
+vidéos** : des essais pour voir jusqu'où va la chaîne, avec leurs défauts, pas des productions finies.
+Cliquer sur un aperçu pour ouvrir la vidéo (avec le son).
+
+| La Dernière Orbite — bataille spatiale (1 min) | La Planète Juteuse — planète des fruits (30 s) |
+|---|---|
+| [![Aperçu de La Dernière Orbite](exemples/videos/la-derniere-orbite.gif)](exemples/videos/la-derniere-orbite.mp4) | [![Aperçu de La Planète Juteuse](exemples/videos/la-planete-juteuse.gif)](exemples/videos/la-planete-juteuse.mp4) |
+| Vaisseaux et personnages générés avec **Pixal3D**, puis mis en scène dans Blender. Musique et effets, sans voix. | Dessin animé modélisé **directement dans Blender**, sans modèle généré par ComfyUI. Voix de synthèse en français. |
+| [Voir](exemples/videos/la-derniere-orbite.mp4) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Derniere_Orbite.mp4) (65 Mo) | [Voir](exemples/videos/la-planete-juteuse.mp4) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Planete_Juteuse.mp4) (57 Mo) |
+
+Comment elles ont été faites : [exemples/videos/](exemples/videos/).
+
 ## Installation rapide
 
 **Prérequis** : Windows 10/11, carte AMD RDNA 4 avec un pilote Adrenalin récent, ≈ 30 Go libres (≈ 45 Go avec
@@ -153,6 +167,7 @@ scripts/
 custom_nodes/rocm_gfx1201_sdpa.py  correctif d'attention RDNA 4, copié dans ComfyUI\custom_nodes
 claude/skills/modele-3d-local/   le skill Claude Code (modèle ; les chemins sont renseignés à l'installation)
 exemples/hache-viking/           image de départ, GLB version jeu, aperçus, vidéos en rotation
+exemples/videos/                 premiers tests de vidéos : bataille spatiale, planète des fruits
 images/                          planche de comparaison des moteurs
 tests/tester-tout.ps1            test complet sur une copie jetable
 docs/                            documentation
@@ -184,5 +199,5 @@ restent soumis à leur propre licence — en particulier **Hunyuan3D 2.1 (Tencen
 s'applique pas dans l'Union européenne, au Royaume-Uni ni en Corée du Sud**, et, pour un usage commercial, MoGe-2
 (CC BY-NC-SA, utilisé par Pixal3D), DINOv3 et UltraTex (FLUX non commercial). L'image d'exemple de la hache vient du
 dépôt [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates) (licence MIT) ; les modèles 3D,
-aperçus et vidéos de `exemples/` ont été générés à partir d'elle par ce dépôt. Liste complète des outils et modèles avec
+aperçus et vidéos de `exemples/hache-viking/` ont été générés à partir d'elle par ce dépôt. Liste complète des outils et modèles avec
 versions, liens et licences : [docs/references.md](docs/references.md).
