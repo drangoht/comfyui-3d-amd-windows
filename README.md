@@ -43,11 +43,19 @@ Cliquer sur un aperçu pour ouvrir la vidéo (avec le son).
 
 | La Dernière Orbite — bataille spatiale (1 min) | La Planète Juteuse — planète des fruits (30 s) |
 |---|---|
-| [![Aperçu de La Dernière Orbite](exemples/videos/la-derniere-orbite.gif)](exemples/videos/la-derniere-orbite.mp4) | [![Aperçu de La Planète Juteuse](exemples/videos/la-planete-juteuse.gif)](exemples/videos/la-planete-juteuse.mp4) |
+| [![Aperçu de La Dernière Orbite](exemples/videos/la-derniere-orbite.gif)](https://github.com/user-attachments/assets/fbfbc719-0880-4af2-9fb3-23d97ca8e50a) | [![Aperçu de La Planète Juteuse](exemples/videos/la-planete-juteuse.gif)](https://github.com/user-attachments/assets/25a2a4e7-eae5-460a-a0fa-733b34be2426) |
 | Vaisseaux et personnages générés avec **Pixal3D**, puis mis en scène dans Blender. Musique et effets, sans voix. | Dessin animé modélisé **directement dans Blender**, sans modèle généré par ComfyUI. Voix de synthèse en français. |
-| [Voir](exemples/videos/la-derniere-orbite.mp4) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Derniere_Orbite.mp4) (65 Mo) | [Voir](exemples/videos/la-planete-juteuse.mp4) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Planete_Juteuse.mp4) (57 Mo) |
+| [Voir](https://github.com/user-attachments/assets/fbfbc719-0880-4af2-9fb3-23d97ca8e50a) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Derniere_Orbite.mp4) (65 Mo) | [Voir](https://github.com/user-attachments/assets/25a2a4e7-eae5-460a-a0fa-733b34be2426) · [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Planete_Juteuse.mp4) (57 Mo) |
 
-Comment elles ont été faites : [exemples/videos/](exemples/videos/).
+**Lecture directe — La Dernière Orbite :**
+
+https://github.com/user-attachments/assets/fbfbc719-0880-4af2-9fb3-23d97ca8e50a
+
+**Lecture directe — La Planète Juteuse :**
+
+https://github.com/user-attachments/assets/25a2a4e7-eae5-460a-a0fa-733b34be2426
+
+Comment elles ont été faites, et crédits : [exemples/videos/](exemples/videos/).
 
 ## Installation rapide
 

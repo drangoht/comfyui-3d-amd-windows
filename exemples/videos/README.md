@@ -6,7 +6,7 @@ montrent ce que la chaîne sait faire aujourd'hui, pas un travail de studio.
 
 ## La Dernière Orbite — bataille spatiale
 
-[![Aperçu](la-derniere-orbite.gif)](la-derniere-orbite.mp4)
+https://github.com/user-attachments/assets/fbfbc719-0880-4af2-9fb3-23d97ca8e50a
 
 Une minute de bataille autour de la Terre, entre une flotte de cuirassés et des vaisseaux vivants. Pas de voix.
 
@@ -16,12 +16,12 @@ Une minute de bataille autour de la Terre, entre une flotte de cuirassés et des
 - **Finition** : étalonnage, halos, reflets d'objectif et grain ajoutés par script, montage avec ffmpeg.
 - **Son** : musique originale jouée avec la banque de sons FluidR3 (licence MIT), effets sonores synthétisés.
 
-[Voir la vidéo](la-derniere-orbite.mp4) (720p, 9 Mo) ·
+Fichier 720p : [la-derniere-orbite.mp4](la-derniere-orbite.mp4?raw=true) (9 Mo) ·
 [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Derniere_Orbite.mp4) (65 Mo)
 
 ## La Planète Juteuse — planète des fruits
 
-[![Aperçu](la-planete-juteuse.gif)](la-planete-juteuse.mp4)
+https://github.com/user-attachments/assets/25a2a4e7-eae5-460a-a0fa-733b34be2426
 
 Trente secondes de dessin animé : quatre fruits se demandent si leur planète ne serait pas, elle aussi, un fruit.
 
@@ -29,7 +29,7 @@ Trente secondes de dessin animé : quatre fruits se demandent si leur planète n
 - **Voix** : synthèse vocale locale avec Piper, puis transformées en voix de dessin animé.
 - **Son** : musique et bruitages synthétisés.
 
-[Voir la vidéo](la-planete-juteuse.mp4) (720p, 9 Mo) ·
+Fichier 720p : [la-planete-juteuse.mp4](la-planete-juteuse.mp4?raw=true) (9 Mo) ·
 [Télécharger en 1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/videos-tests-1/La_Planete_Juteuse.mp4) (57 Mo)
 
 ### Crédits des voix (Piper, français)
