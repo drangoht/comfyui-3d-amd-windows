@@ -41,6 +41,10 @@ Neuf portes, neuf capitales, un seul mouvement. Une femme de dos pousse une port
 Rabat, Le Caire, Pékin, Tokyo, La Havane et Reykjavik. **Toutes les images sont générées par IA**, sur la même Radeon RX 9070, avec
 **Qwen-Image-Edit** (images) et **LTX-2.5** (vidéo) dans ComfyUI. Musique originale, sans voix ni bruitage.
 
+[![Aperçu animé de Seuils](exemples/videos/seuils.gif)](exemples/videos/seuils.md)
+
+**Le film complet, avec le son** (il commence dans le noir) :
+
 https://github.com/user-attachments/assets/04a85d52-fb8c-4f72-993e-0f0e7c05e05e
 
 **[Les étapes de fabrication, les modèles et les outils](exemples/videos/seuils.md)** · Télécharger en
