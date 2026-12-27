@@ -35,6 +35,22 @@ Vidéos MP4 et modèle GLB : [exemples/hache-viking/](exemples/hache-viking/).
 >
 > Avec une autre carte, il faudra sûrement adapter : voir [docs/05-depannage.md](docs/05-depannage.md#autre-configuration).
 
+## Seuils : un film d'une minute généré en local
+
+Neuf portes, neuf capitales, un seul mouvement. Une femme de dos pousse une porte à Paris et ressort à Londres, puis à Rome,
+Rabat, Le Caire, Pékin, Tokyo, La Havane et Reykjavik. **Toutes les images sont générées par IA**, sur la même Radeon RX 9070, avec
+**Qwen-Image-Edit** (images) et **LTX-2.5** (vidéo) dans ComfyUI. Musique originale, sans voix ni bruitage.
+
+https://github.com/user-attachments/assets/04a85d52-fb8c-4f72-993e-0f0e7c05e05e
+
+**[Les étapes de fabrication, les modèles et les outils](exemples/videos/seuils.md)** · Télécharger en
+[4K](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/seuils-v7/Seuils_4K.mp4) (239 Mo) ou en
+[1080p](https://github.com/drangoht/comfyui-3d-amd-windows/releases/download/seuils-v7/Seuils_1080p.mp4) (26 Mo)
+
+> [!NOTE]
+> LTX-2.5 et Qwen-Image-Edit ne sont pas installés par les scripts de ce dépôt. La page de fabrication indique où les
+> trouver et avec quels réglages.
+
 ## Premiers tests de vidéos
 
 Deux petits films d'animation faits sur la même machine avec Blender et Claude Code. **Ce sont mes tout premiers tests de
@@ -176,7 +192,7 @@ scripts/
 custom_nodes/rocm_gfx1201_sdpa.py  correctif d'attention RDNA 4, copié dans ComfyUI\custom_nodes
 claude/skills/modele-3d-local/   le skill Claude Code (modèle ; les chemins sont renseignés à l'installation)
 exemples/hache-viking/           image de départ, GLB version jeu, aperçus, vidéos en rotation
-exemples/videos/                 premiers tests de vidéos : bataille spatiale, planète des fruits
+exemples/videos/                 films : Seuils (et sa fabrication), bataille spatiale, planète des fruits
 images/                          planche de comparaison des moteurs
 tests/tester-tout.ps1            test complet sur une copie jetable
 docs/                            documentation

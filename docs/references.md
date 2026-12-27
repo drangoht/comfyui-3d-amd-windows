@@ -20,6 +20,17 @@ En pratique : pour un usage **personnel ou non commercial**, tout est utilisable
 Royaume-Uni et en Corée du Sud). Pour un usage **commercial**, vérifier en particulier MoGe-2 (dont dépend Pixal3D),
 DINOv3 et UltraTex ; TRELLIS.2 avec `--moteur trellis2` n'utilise pas MoGe-2.
 
+### Modèles du film Seuils (non installés par les scripts)
+
+| Modèle | Dépôt de téléchargement | Licence |
+|---|---|---|
+| LTX-2.5 22B distillé (int8), encodeur Gemma 4 12B, VAE vidéo et audio | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) (accès conditionné) | [LTX-2.x Community License](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x) |
+| Qwen-Image-Edit-2511 | [Comfy-Org/Qwen-Image-Edit_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI) | Apache-2.0 |
+| LoRA Qwen-Image-Edit-2511 Lightning | [lightx2v/Qwen-Image-Edit-2511-Lightning](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning) | Apache-2.0 |
+| Qwen2.5-VL 7B et VAE Qwen-Image | [Comfy-Org/Qwen-Image_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI) | Apache-2.0 |
+
+Fichiers, tailles, outils et crédits des photos de référence : [exemples/videos/seuils.md](../exemples/videos/seuils.md).
+
 ## Logiciels
 
 | Outil | Version | Lien | Licence |

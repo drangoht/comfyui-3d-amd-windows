@@ -1,4 +1,13 @@
-# Premiers tests de vidéos
+# Vidéos
+
+## Seuils
+
+[![Aperçu de Seuils](seuils.gif)](seuils.md)
+
+Neuf portes, neuf capitales, une minute, avec des images entièrement générées par IA (Qwen-Image-Edit et LTX-2.5).
+**[Voir le film et ses étapes de fabrication](seuils.md)**
+
+## Premiers tests de vidéos
 
 Ces deux films sont **mes tout premiers tests de vidéos** avec Blender et Claude Code, en décembre 2026, sur la machine
 décrite dans le [README principal](../../README.md) (Radeon RX 9070). Ce sont des essais, avec leurs défauts : ils
